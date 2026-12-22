@@ -1,0 +1,60 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "clauder",
+  "description": "Plugins by hyunjae-labs",
+  "owner": {
+    "name": "hyunjae-labs"
+  },
+  "plugins": [
+    {
+      "name": "lore",
+      "description": "Semantic search MCP + query optimization skill for Claude Code conversation history",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/lore.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/lore"
+    },
+    {
+      "name": "ember",
+      "description": "Personal todo MCP server with hybrid semantic search for Claude Code",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/ember.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/ember"
+    },
+    {
+      "name": "tendr",
+      "description": "Lets Claude manage your other Claude Code sessions across tmux, herdr and the desktop app: open, restart onto new versions, relink Remote Control, restore after a reboot",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/tendr.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/tendr"
+    },
+    {
+      "name": "herald",
+      "description": "A messenger between Claude Code and other agent CLIs: hands work to Gemini (Antigravity CLI), runs it live in a herdr pane, and confirms each message was received",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/herald.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/herald"
+    },
+    {
+      "name": "nod",
+      "description": "Claude gets stuck at a login, code or CAPTCHA: it sends a link, and you do that one step on your phone",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/nod.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/nod"
+    }
+  ]
+}

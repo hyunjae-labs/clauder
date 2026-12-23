@@ -7,24 +7,14 @@
   },
   "plugins": [
     {
-      "name": "lore",
-      "description": "Semantic search MCP + query optimization skill for Claude Code conversation history",
+      "name": "nod",
+      "description": "Claude gets stuck at a login, code or CAPTCHA: it sends a link, and you do that one step on your phone",
       "category": "productivity",
       "source": {
         "source": "url",
-        "url": "https://github.com/hyunjae-labs/lore.git"
+        "url": "https://github.com/hyunjae-labs/nod.git"
       },
-      "homepage": "https://github.com/hyunjae-labs/lore"
-    },
-    {
-      "name": "ember",
-      "description": "Personal todo MCP server with hybrid semantic search for Claude Code",
-      "category": "productivity",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/hyunjae-labs/ember.git"
-      },
-      "homepage": "https://github.com/hyunjae-labs/ember"
+      "homepage": "https://github.com/hyunjae-labs/nod"
     },
     {
       "name": "tendr",
@@ -45,6 +35,26 @@
         "url": "https://github.com/hyunjae-labs/peer.git"
       },
       "homepage": "https://github.com/hyunjae-labs/peer"
+    },
+    {
+      "name": "scribe",
+      "description": "Keeps what your Claude Code sessions learn, in the background: preferences in the project's memory, lessons in project or shared notes, wrong records corrected",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/scribe.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/scribe"
+    },
+    {
+      "name": "lore",
+      "description": "Semantic search MCP + query optimization skill for Claude Code conversation history",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/lore.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/lore"
     }
   ]
 }

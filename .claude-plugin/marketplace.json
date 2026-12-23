@@ -17,16 +17,6 @@
       "homepage": "https://github.com/hyunjae-labs/lore"
     },
     {
-      "name": "ember",
-      "description": "Personal todo MCP server with hybrid semantic search for Claude Code",
-      "category": "productivity",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/hyunjae-labs/ember.git"
-      },
-      "homepage": "https://github.com/hyunjae-labs/ember"
-    },
-    {
       "name": "tendr",
       "description": "Lets Claude manage your other Claude Code sessions across tmux, herdr and the desktop app: open, restart onto new versions, relink Remote Control, restore after a reboot",
       "category": "productivity",

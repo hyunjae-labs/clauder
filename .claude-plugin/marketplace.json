@@ -35,6 +35,16 @@
         "url": "https://github.com/hyunjae-labs/tendr.git"
       },
       "homepage": "https://github.com/hyunjae-labs/tendr"
+    },
+    {
+      "name": "peer",
+      "description": "Hand work to Gemini (Antigravity CLI) from Claude Code and always know what it is doing: see each step, answer its permission requests and questions, and be woken when it finishes or gets stuck",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/peer.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/peer"
     }
   ]
 }

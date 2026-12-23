@@ -4,6 +4,8 @@
 
 [한국어 README](README.ko.md)
 
+![Your Claude Code in the middle: nod links it to your phone, tendr to other sessions, peer to Gemini, scribe to notes, lore to past conversations](docs/how-en.png)
+
 | Plugin | What it does for you | Runs on |
 |---|---|---|
 | [**nod**](https://github.com/hyunjae-labs/nod) | Claude is stuck at a login, a one-time code or a CAPTCHA while you are out. It sends you a link, you do that one step on your phone, and it carries on. | macOS, Windows, Linux |

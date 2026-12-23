@@ -4,6 +4,8 @@
 
 [English README](README.md)
 
+![내 Claude Code를 가운데 두고 nod는 휴대폰, tendr는 다른 세션, peer는 Gemini, scribe는 노트, lore는 지난 대화를 잇는 그림](docs/how-ko.png)
+
 | 플러그인 | 해 주는 일 | 되는 곳 |
 |---|---|---|
 | [**nod**](https://github.com/hyunjae-labs/nod/blob/main/README.ko.md) | 밖에 있는데 Claude가 로그인, 인증번호, 보안문자에서 막히면 링크를 보냅니다. 휴대폰으로 그 한 단계만 해 주면 이어서 일합니다. | macOS, Windows, 리눅스 |

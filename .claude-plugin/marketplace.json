@@ -35,16 +35,6 @@
         "url": "https://github.com/hyunjae-labs/tendr.git"
       },
       "homepage": "https://github.com/hyunjae-labs/tendr"
-    },
-    {
-      "name": "nod",
-      "description": "Claude gets stuck at a login, code or CAPTCHA: it sends a link, and you do that one step on your phone",
-      "category": "productivity",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/hyunjae-labs/nod.git"
-      },
-      "homepage": "https://github.com/hyunjae-labs/nod"
     }
   ]
 }

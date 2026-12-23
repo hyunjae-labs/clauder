@@ -37,16 +37,6 @@
       "homepage": "https://github.com/hyunjae-labs/tendr"
     },
     {
-      "name": "herald",
-      "description": "A messenger between Claude Code and other agent CLIs: hands work to Gemini (Antigravity CLI), runs it live in a herdr pane, and confirms each message was received",
-      "category": "productivity",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/hyunjae-labs/herald.git"
-      },
-      "homepage": "https://github.com/hyunjae-labs/herald"
-    },
-    {
       "name": "nod",
       "description": "Claude gets stuck at a login, code or CAPTCHA: it sends a link, and you do that one step on your phone",
       "category": "productivity",

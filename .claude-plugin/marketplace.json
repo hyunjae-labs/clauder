@@ -55,6 +55,16 @@
         "url": "https://github.com/hyunjae-labs/lore.git"
       },
       "homepage": "https://github.com/hyunjae-labs/lore"
+    },
+    {
+      "name": "kakaotalk",
+      "description": "Find anything in KakaoTalk on your Mac without opening a chat, send messages, photos and files, and if you want keep them before they are gone (unofficial)",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hyunjae-labs/kakaotalk.git"
+      },
+      "homepage": "https://github.com/hyunjae-labs/kakaotalk"
     }
   ]
 }

@@ -1,10 +1,10 @@
 # clauder
 
-**Five plugins that take over the chores around Claude Code.** Each one does a single job and can be installed on its own.
+**Six plugins that take over the chores around Claude Code.** Each one does a single job and can be installed on its own.
 
 [한국어 README](README.ko.md)
 
-![Your Claude Code in the middle: nod links it to your phone, tendr to other sessions, peer to Gemini, scribe to notes, lore to past conversations](docs/how-en.png)
+![Your Claude Code in the middle: nod links it to your phone, tendr to other sessions, peer to Gemini, scribe to notes, lore to past conversations, kakaotalk to KakaoTalk on the Mac](docs/how-en.png)
 
 | Plugin | What it does for you | How it works | Runs on |
 |---|---|---|---|
@@ -13,6 +13,7 @@
 | [**peer**](https://github.com/hyunjae-labs/peer) | Hands work to Gemini; Claude answers its permission requests and questions, and when Gemini stalls, peer starts it again once before it tells Claude. | talks to the Antigravity CLI over ACP (JSON-RPC) | macOS, Linux |
 | [**scribe**](https://github.com/hyunjae-labs/scribe) | Picks what a session learned, writes it into memory and notes, and corrects records that turned out wrong. | hooks start `claude -p`; Python checks every quote and does the writing | macOS, Windows, Linux |
 | [**lore**](https://github.com/hyunjae-labs/lore) | Searches what you discussed with Claude Code, Codex and Antigravity, on your own computer. | MCP server; vector search (sqlite-vec) and BM25 (FTS5) merged with RRF | Anywhere with Node.js 20+ (checked on macOS) |
+| [**kakaotalk**](https://github.com/hyunjae-labs/kakaotalk) | Finds messages, photos and files in KakaoTalk on your Mac, and sends messages. If you want, it keeps them before they are gone. Not made by Kakao. | reads a copy of the chats stored on the Mac; works KakaoTalk's window only to send | macOS 13 or later |
 
 ## Install
 
@@ -30,6 +31,7 @@ Then install what you want:
 /plugin install peer@clauder
 /plugin install scribe@clauder
 /plugin install lore@clauder
+/plugin install kakaotalk@clauder
 ```
 
 Finish with `/reload-plugins`. You can also just tell Claude: "Add the hyunjae-labs/clauder marketplace and install nod."
@@ -53,4 +55,4 @@ scribe and lore go together: scribe keeps the short rules, lore finds the whole 
 /plugin uninstall nod@clauder
 ```
 
-All five are free and open source (MIT).
+All six are free and open source (MIT).

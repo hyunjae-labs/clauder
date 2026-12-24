@@ -6,13 +6,13 @@
 
 ![내 Claude Code를 가운데 두고 nod는 휴대폰, tendr는 다른 세션, peer는 Gemini, scribe는 노트, lore는 지난 대화를 잇는 그림](docs/how-ko.png)
 
-| 플러그인 | 해 주는 일 | 되는 곳 |
-|---|---|---|
-| [**nod**](https://github.com/hyunjae-labs/nod/blob/main/README.ko.md) | 밖에 있는데 Claude가 로그인, 인증번호, 보안문자에서 막히면 링크를 보냅니다. 휴대폰으로 그 한 단계만 해 주면 이어서 일합니다. | macOS, Windows, 리눅스 |
-| [**tendr**](https://github.com/hyunjae-labs/tendr/blob/main/README.ko.md) | Claude가 다른 Claude Code 세션을 돌봅니다. 새로 열고, 같은 대화 그대로 새 버전으로 껐다 켜고, 끊긴 원격 연결을 다시 붙입니다. | macOS, 리눅스 |
-| [**peer**](https://github.com/hyunjae-labs/peer/blob/main/README.ko.md) | Claude가 Gemini에게 일을 맡기고, 무엇을 하는지, 무엇을 묻는지, 어디서 막혔는지 늘 압니다. | macOS, 리눅스 |
-| [**scribe**](https://github.com/hyunjae-labs/scribe/blob/main/README.ko.md) | 세션에서 배운 것을 다음 세션이 찾을 수 있는 곳에 적어 두고, 틀린 기록은 고칩니다. | macOS, Windows, 리눅스 |
-| [**lore**](https://github.com/hyunjae-labs/lore/blob/main/README.ko.md) | Claude Code, Codex, Antigravity와 나눈 지난 대화를 뜻과 낱말로 찾습니다. 모두 내 컴퓨터 안에서 합니다. | Node.js 20 이상 (macOS에서 확인) |
+| 플러그인 | 해 주는 일 | 동작 방식 | 되는 곳 |
+|---|---|---|---|
+| [**nod**](https://github.com/hyunjae-labs/nod/blob/main/README.ko.md) | Claude가 로그인, 인증번호, 보안문자에서 막히면 그 브라우저 탭을 링크로 휴대폰에 넘깁니다. 휴대폰에서 그 단계만 하면 이어서 일합니다. | 크롬 확장 + CDP로 화면과 입력을 주고받고, 휴대폰과는 AES-GCM으로 암호화 | macOS, Windows, 리눅스 |
+| [**tendr**](https://github.com/hyunjae-labs/tendr/blob/main/README.ko.md) | 다른 Claude Code 세션을 열고, 같은 대화 그대로 새 버전으로 재시작하고, 재부팅 뒤 되살립니다. | 프로세스 정보로 세션을 찾고, 유휴를 확인한 뒤 `SIGTERM`과 `claude --resume`으로 재시작 | macOS, 리눅스 |
+| [**peer**](https://github.com/hyunjae-labs/peer/blob/main/README.ko.md) | Gemini에게 일을 맡기고, 권한 요청이나 질문이 오면 Claude가 답합니다. Gemini가 멈추면 peer가 한 번 다시 시작하고, 또 멈추면 Claude에게 알립니다. | Antigravity CLI와 ACP(JSON-RPC)로 통신 | macOS, 리눅스 |
+| [**scribe**](https://github.com/hyunjae-labs/scribe/blob/main/README.ko.md) | 대화에서 배운 것을 골라 메모리와 노트에 적고, 틀린 기록은 고칩니다. | 훅이 띄운 `claude -p`가 뽑고, Python이 인용을 검증한 뒤 기록 | macOS, Windows, 리눅스 |
+| [**lore**](https://github.com/hyunjae-labs/lore/blob/main/README.ko.md) | Claude Code, Codex, Antigravity와 나눈 지난 대화를 찾습니다. 모두 내 컴퓨터 안에서 합니다. | MCP 서버. 벡터 검색(sqlite-vec)과 BM25(FTS5)를 RRF로 합침 | Node.js 20 이상 (macOS에서 확인) |
 
 ## 설치
 

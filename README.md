@@ -6,13 +6,13 @@
 
 ![Your Claude Code in the middle: nod links it to your phone, tendr to other sessions, peer to Gemini, scribe to notes, lore to past conversations](docs/how-en.png)
 
-| Plugin | What it does for you | Runs on |
-|---|---|---|
-| [**nod**](https://github.com/hyunjae-labs/nod) | Claude is stuck at a login, a one-time code or a CAPTCHA while you are out. It sends you a link, you do that one step on your phone, and it carries on. | macOS, Windows, Linux |
-| [**tendr**](https://github.com/hyunjae-labs/tendr) | Claude looks after your other Claude Code sessions: opens them, restarts them onto a new version in the same conversation, brings back dropped Remote Control links. | macOS, Linux |
-| [**peer**](https://github.com/hyunjae-labs/peer) | Claude hands work to Gemini and always knows what it is doing: each step, each question, and when it is stuck. | macOS, Linux |
-| [**scribe**](https://github.com/hyunjae-labs/scribe) | What a session learned is written down where the next one will find it, and wrong records are corrected. | macOS, Windows, Linux |
-| [**lore**](https://github.com/hyunjae-labs/lore) | Search everything you ever discussed with Claude Code, Codex or Antigravity, by meaning and by word, on your own computer. | Anywhere with Node.js 20+ (checked on macOS) |
+| Plugin | What it does for you | How it works | Runs on |
+|---|---|---|---|
+| [**nod**](https://github.com/hyunjae-labs/nod) | When Claude is stuck at a login, a one-time code or a CAPTCHA, it hands that browser tab to your phone with a link. You do the one step and it carries on. | Chrome extension + CDP for picture and input; AES-GCM between phone and computer | macOS, Windows, Linux |
+| [**tendr**](https://github.com/hyunjae-labs/tendr) | Opens your other Claude Code sessions, restarts them onto a new version in the same conversation, restores them after a reboot. | finds sessions from process data, checks that they are idle, then `SIGTERM` and `claude --resume` | macOS, Linux |
+| [**peer**](https://github.com/hyunjae-labs/peer) | Hands work to Gemini; Claude answers its permission requests and questions, and when Gemini stalls, peer starts it again once before it tells Claude. | talks to the Antigravity CLI over ACP (JSON-RPC) | macOS, Linux |
+| [**scribe**](https://github.com/hyunjae-labs/scribe) | Picks what a session learned, writes it into memory and notes, and corrects records that turned out wrong. | hooks start `claude -p`; Python checks every quote and does the writing | macOS, Windows, Linux |
+| [**lore**](https://github.com/hyunjae-labs/lore) | Searches what you discussed with Claude Code, Codex and Antigravity, on your own computer. | MCP server; vector search (sqlite-vec) and BM25 (FTS5) merged with RRF | Anywhere with Node.js 20+ (checked on macOS) |
 
 ## Install
 
